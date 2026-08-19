@@ -2,7 +2,7 @@
 
 AI Game Arena 的社区内容库，专门收录不同作者提交的规则 Markdown 和 Mods。
 
-本仓库独立于 [AI Game Arena](https://github.com/baisama-cloud/ai-game-arena) 游戏源码仓库。它不是 DSH 插件库，也不会注册到 DSH 插件市场。
+本仓库独立于 [AI Game Arena](https://github.com/baisama-cloud/ai-game-arena) 游戏源码仓库。
 
 ## 内容
 
