@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/baisama-cloud/ai-game-arena/blob/main/mods/mod.schema.json",
+  "title": "AI Game Arena Mod Manifest",
+  "type": "object",
+  "required": ["id", "name", "version", "description", "compatibility", "permissions"],
+  "properties": {
+    "id": { "type": "string", "description": "小写短横线格式的唯一标识" },
+    "name": { "type": "string" },
+    "version": { "type": "string" },
+    "description": { "type": "string" },
+    "compatibility": { "type": "string" },
+    "entry": { "type": ["string", "null"] },
+    "permissions": {
+      "type": "array",
+      "items": { "enum": ["read-public-rules", "read-public-events", "write-ui-panel", "propose-referee-event"] },
+      "uniqueItems": true
+    },
+    "config": { "type": "object" }
+  },
+  "additionalProperties": false
+}

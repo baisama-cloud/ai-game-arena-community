@@ -1,0 +1,14 @@
+{
+  "$schema": "../mod.schema.json",
+  "id": "turn-timer",
+  "name": "回合计时器",
+  "version": "1.0.0",
+  "description": "为当前玩家的发言窗口提供可配置的倒计时和超时事件提案。",
+  "compatibility": ">=0.2.0",
+  "entry": null,
+  "permissions": ["read-public-rules", "write-ui-panel", "propose-referee-event"],
+  "config": {
+    "defaultSeconds": 120,
+    "warningSeconds": 30
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "../mod.schema.json",
+  "id": "replace-with-mod-id",
+  "name": "Mod 名称",
+  "version": "1.0.0",
+  "description": "说明 Mod 对游戏流程或界面的影响。",
+  "compatibility": ">=0.2.0",
+  "entry": null,
+  "permissions": [],
+  "config": {}
+}
